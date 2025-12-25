@@ -1,0 +1,29 @@
+### Fuel Route Optimizer API Demo
+### Use REST Client extension: Click "Send Request" above each request
+
+### ========================================
+### 1. Health Check - Shows truck stop count
+### ========================================
+GET http://127.0.0.1:8000/api/health/
+
+### ========================================
+### 2. Short Route (LA to SF) - Under 500 miles, no fuel stops needed
+### ========================================
+POST http://127.0.0.1:8000/api/route/optimize/
+Content-Type: application/json
+
+{
+    "start_location": "Los Angeles, CA",
+    "end_location": "San Francisco, CA"
+}
+
+### ========================================
+### 3. Cross-Country Route (LA to NY) - 2,781 miles, multiple fuel stops
+### ========================================
+POST http://127.0.0.1:8000/api/route/optimize/
+Content-Type: application/json
+
+{
+    "start_location": "Los Angeles, CA",
+    "end_location": "New York, NY"
+}

@@ -1,0 +1,22 @@
+# Django and REST Framework
+Django>=5.0,<5.1
+djangorestframework>=3.14.0
+
+# HTTP requests for routing API
+requests>=2.31.0
+
+# Geocoding
+geopy>=2.4.1
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Polyline encoding/decoding
+polyline>=2.0.0
+
+# For async geocoding (optional)
+aiohttp>=3.9.0
+
+# Development
+pytest>=7.4.0
+pytest-django>=4.7.0
